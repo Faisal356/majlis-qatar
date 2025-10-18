@@ -1,0 +1,207 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@font-face {
+    font-family: 'interRegular';
+    src: url('./fonts/Inter-Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'interMedium';
+    src: url('./fonts/Inter-Medium.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'interSemiBold';
+    src: url('./fonts/Inter-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'interBold';
+    src: url('./fonts/Inter-Bold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Tajawal';
+    src: url('./fonts/Tajawal-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Tajawal';
+    src: url('./fonts/Tajawal-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NotoNaskhArabic';
+    src: url('./fonts/NotoNaskhArabic-Bold.ttf') format('woff2');
+}
+
+@font-face {
+    font-family: 'NotoNaskhArabic';
+    src: url('./fonts/NotoNaskhArabic-Medium.ttf') format('woff2');
+}
+
+@font-face {
+    font-family: 'NotoNaskhArabic';
+    src: url('./fonts/NotoNaskhArabic-Regular.ttf') format('woff2');
+}
+
+@font-face {
+    font-family: 'NotoNaskhArabic';
+    src: url('./fonts/NotoNaskhArabic-Bold.ttf') format('woff2');
+}
+
+@font-face {
+    font-family: 'NotoNaskhArabic';
+    src: url('./fonts/NotoNaskhArabic-SemiBold.ttf') format('woff2');
+}
+
+
+
+body {
+    font-size: 14.5px;
+    margin: 0 auto;
+    overflow-x: hidden;
+    word-break: break-word;
+    overflow-wrap: break-word;
+
+}
+
+body {
+    @apply bg-white text-black dark:bg-[#222222] dark:text-white;
+}
+
+.sidebar-top {
+    top: 58px;
+}
+
+.Toastify__toast-container{
+    z-index:99999999
+}
+.show-icon:hover{
+    opacity:100%;
+}
+
+/* nprogress-custom.css */
+
+/* Progress bar */
+#nprogress .bar {
+  background: #16a34a !important; /* Green (Tailwind's emerald-600) */
+  height: 3px; /* Thicker line */
+}
+
+/* Spinner (we disabled showSpinner in config, but just in case) */
+#nprogress .spinner-icon {
+  border-top-color: #16a34a !important;
+  border-left-color: #16a34a !important;
+}
+
+/* Optional: shadow glow for nicer look */
+#nprogress .bar {
+  box-shadow: 0 0 10px #16a34a, 0 0 5px #16a34a;
+}
+
+
+@media screen and (max-width:1024px) {
+    .sidebar-top {
+        top: 56px;
+    }
+
+    .main {
+        left: 2.5%;
+        right: 0;
+    }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.slice,
+.nameTooltip {
+    transition: all 1s ease;
+}
+
+.show:hover .slice {
+    display: block;
+}
+
+.name:hover .nameTooltip {
+    display: inline-flex;
+}
+ .animate-shimmer {
+ animation: shimmer 1.5s infinite;
+background-size: 200% 100%;
+
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@theme inline {
+    --font-tajawal: 'Tajawal', 'sans-serif';
+    --font-naskh-regular: 'NotoNaskhArabic-Regular', 'serif';
+    --font-naskh-medium: 'NotoNaskhArabic-Medium', 'serif';
+    --font-naskh-semibold: 'NotoNaskhArabic-SemiBold', 'serif';
+    --font-naskh-bold: 'NotoNaskhArabic-Bold', 'serif';
+    --font-interRegular: 'interRegular', 'sans-serif';
+    --font-interMedium: 'interMedium', 'sans-serif';
+    --font-interBold: 'interBold', 'sans-serif';
+    --font-interSemiBold: 'interSemiBold', 'sans-serif';
+    --shadow-custom: -2px 2px 4px 0px #0000001A;
+    --shadow-topbar: 0px 2px 8px 0px #00000017;
+    --shadow-card: 0px 1.57px 7.86px 0px #00000033;
+    --shadow-collapse: 0px 1px 3px 0px #00000052;
+
+    --color-primary: #000000;
+    --color-secondary: rgba(0, 0, 0, 0.88);
+    --color-semi-primary: #4f4f4f;
+
+
+    --color-harp: #E5EBEE;
+    --color-main: #8A1538;
+    --color-cancel: #E7E7E7;
+    --color-btnsecondary: #B6B6B6;
+    --color-disabled: #D1D1D1;
+    --color-rock: #F6F6F6;
+    --color-monsoon: #858585;
+    --color-mons: #d4d4d4;
+    --color-wenge: #575757;
+    --color-berry: #8A1538;
+    --color-iron: #D9D9D9;
+    --color-zircon: #F6F8F9;
+    --color-mercury: #E2E2E2;
+    --color-haze: #F1F1F1;
+    --color-vampire: #525252;
+    --color-pale: #747474;
+    --color-liver: #4A4A4A;
+    --color-dawn: #E8E8E8;
+    --color-smok: #f4f4f4;
+    --color-wisp: #F6F8F9;
+    --color-pearl: #E0E0E0;
+    --color-cloud: #c5c5c5;
+    --color-gun: #374151;
+    --color-amour: #EFEFEF;
+    --color-pinklace: #FFE4E6;
+    --color-rosy: #F97385;
+    --color-dark-primary: #3F3F3F;
+    --color-dark-secondary: #353535;
+    --color-dark-half-primary: #575757;
+    --color-dark-half-secondary: #736B6B;
+    --color-dark-active-primary: #2A3236;
+    --color-dark-active-secondary: #404040;
+    --color-dark-card-primary: #262626;
+    --color-dark-card-secondary: #171717;
+    --color-dark-input: #373737
+}

@@ -1,0 +1,12 @@
+[
+    {
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.majlis.app",
+        "sha256_cert_fingerprints": [
+          "37:27:AA:94:4C:35:B8:04:A2:4C:01:0C:32:EF:F4:3D:E8:CC:8F:B6:2E:27:3C:F3:EE:14:E4:86:5E:35:24:FE"
+        ]
+      }
+    }
+]

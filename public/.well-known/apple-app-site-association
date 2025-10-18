@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "H5VBNV87WK.com.majlis.app",
+        "paths": [ "/post/*", "/profile/*", "/" ]
+      }
+    ]
+  }
+}
